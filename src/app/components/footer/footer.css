@@ -1,0 +1,183 @@
+/* FOOTER SECTION */
+
+.footer-section{
+
+    background-color: var(--section-color);
+
+    color: var(--text-color);
+
+    padding: 45px 0 18px;
+
+    border-top: 1px solid var(--border-color);
+
+    transition: 0.4s ease;
+
+}
+
+
+/* CONTENT */
+
+.footer-content{
+
+    text-align: center;
+
+}
+
+
+/* NAME */
+
+.footer-name{
+
+    font-size: 34px;
+
+    font-weight: 700;
+
+    color: var(--primary-color);
+
+    margin-bottom: 8px;
+
+}
+
+
+/* ROLE */
+
+.footer-role{
+
+    font-size: 16px;
+
+    color: var(--secondary-text);
+
+    margin-bottom: 12px;
+
+}
+
+
+/* TAGLINE */
+
+.footer-tagline{
+
+    color: var(--secondary-text);
+
+    font-size: 15px;
+
+    max-width: 650px;
+
+    margin: auto;
+
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* SOCIAL */
+
+.footer-social{
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 16px;
+
+    margin-bottom: 22px;
+
+}
+
+
+/* SOCIAL LINKS */
+
+.footer-social a{
+
+    width: 48px;
+
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background-color: var(--card-color);
+
+    color: var(--text-color);
+
+    text-decoration: none;
+
+    font-size: 20px;
+
+    transition: 0.3s ease;
+
+    border: 1px solid transparent;
+
+}
+
+
+/* HOVER */
+
+.footer-social a:hover{
+
+    transform: translateY(-4px);
+
+    border-color: var(--primary-color);
+
+    color: var(--primary-color);
+
+    box-shadow: 0 8px 20px rgba(56, 189, 248, 0.18);
+
+}
+
+
+/* BOTTOM */
+
+.footer-bottom{
+
+    text-align: center;
+
+    padding-top: 18px;
+
+    border-top: 1px solid var(--border-color);
+
+    color: var(--secondary-text);
+
+    font-size: 14px;
+
+}
+
+@media(max-width: 768px){
+
+    .footer-name{
+
+        font-size: 28px;
+
+    }
+
+    .footer-role{
+
+        font-size: 15px;
+
+    }
+
+    .footer-tagline{
+
+        font-size: 14px;
+
+        padding: 0 10px;
+
+    }
+
+    .footer-social{
+
+        gap: 12px;
+
+        flex-wrap: wrap;
+
+    }
+
+}

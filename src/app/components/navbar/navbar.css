@@ -1,0 +1,184 @@
+/* NAVBAR */
+
+.navbar{
+
+    background: var(--navbar-bg);
+
+    backdrop-filter: blur(12px);
+
+    -webkit-backdrop-filter: blur(12px);
+
+    padding: 20px 0;
+
+    border-bottom: 1px solid var(--border-color);
+
+    transition: 0.4s ease;
+
+}
+
+
+/* LOGO */
+
+.logo{
+
+    color: var(--primary-color);
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+}
+
+
+.logo:hover{
+
+    color: var(--primary-color);
+
+}
+
+
+/* NAV LINKS */
+
+.nav-link{
+
+    color: var(--text-color);
+
+    margin-left: 20px;
+
+    font-weight: 500;
+
+    transition: 0.3s;
+
+}
+
+
+.nav-link:hover{
+
+    color: var(--primary-color);
+
+}
+
+
+/* LOGO CIRCLE */
+
+.logo-circle{
+
+    width: 45px;
+
+    height: 45px;
+
+    border-radius: 50%;
+
+    background-color: var(--primary-color);
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-weight: 700;
+
+    font-size: 18px;
+
+}
+
+
+/* LOGO TEXT */
+
+.logo-text{
+
+    color: var(--text-color);
+
+    margin-left: 12px;
+
+    font-size: 24px;
+
+    font-weight: 600;
+
+}
+
+
+/* BRAND */
+
+.navbar-brand{
+
+    text-decoration: none;
+
+}
+
+
+/* THEME TOGGLE BUTTON */
+
+.theme-toggle-btn{
+
+    background-color: transparent;
+
+    border: 1px solid var(--primary-color);
+
+    color: var(--text-color);
+
+    padding: 8px 18px;
+
+    border-radius: 30px;
+
+    transition: 0.3s ease;
+
+    font-weight: 600;
+
+}
+
+
+/* BUTTON HOVER */
+
+.theme-toggle-btn:hover{
+
+    background-color: var(--primary-color);
+
+    color: white;
+
+}
+
+
+/* REMOVE BLACK CLICK EFFECT */
+
+.theme-toggle-btn:focus{
+
+    outline: none;
+
+    box-shadow: none;
+
+}
+
+
+/* MOBILE TOGGLER BUTTON */
+
+.navbar-toggler{
+
+    border: 1px solid var(--border-color);
+
+}
+
+
+/* REMOVE BLACK OUTLINE */
+
+.navbar-toggler:focus{
+
+    outline: none;
+
+    box-shadow: none;
+
+}
+
+
+/* TOGGLER ICON */
+
+.navbar-toggler-icon{
+
+    filter: var(--toggle-icon-filter);
+
+}

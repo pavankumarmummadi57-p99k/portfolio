@@ -1,1 +1,374 @@
-/* You can add global styles to this file, and also import other style files */
+/* GOOGLE FONT */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+/* =========================
+   GLOBAL THEME VARIABLES
+========================= */
+
+:root{
+
+    /* BACKGROUNDS */
+
+    --bg-color: #f8fafc;
+
+    --section-color: #ffffff;
+
+    --card-color: #f1f5f9;
+
+
+    /* TEXT */
+
+    --text-color: #0f172a;
+
+    --secondary-text: #475569;
+
+
+    /* PRIMARY COLORS */
+
+    --primary-color: #0ea5e9;
+
+    --primary-hover: #0284c7;
+
+    --heading-color: #0369a1;
+
+
+    /* BORDER */
+
+    --border-color: #dbe3ee;
+
+
+    /* NAVBAR */
+
+    --navbar-bg: rgba(255, 255, 255, 0.75);
+
+
+    /* SHADOW */
+
+    --shadow-color: rgba(15, 23, 42, 0.08);
+
+
+    /* ICON */
+
+    --toggle-icon-filter: brightness(0);
+
+}
+
+
+/* =========================
+   DARK THEME
+========================= */
+
+.dark-theme{
+
+    /* BACKGROUNDS */
+
+    --bg-color: #0b1120;
+
+    --section-color: #111827;
+
+    --card-color: #1e293b;
+
+
+    /* TEXT */
+
+    --text-color: #ffffff;
+
+    --secondary-text: #cbd5e1;
+
+
+    /* PRIMARY */
+
+    --primary-color: #38bdf8;
+
+    --primary-hover: #0ea5e9;
+
+    --heading-color: #38bdf8;
+
+
+    /* BORDER */
+
+    --border-color: #334155;
+
+
+    /* NAVBAR */
+
+    --navbar-bg: rgba(15, 23, 42, 0.75);
+
+
+    /* SHADOW */
+
+    --shadow-color: rgba(0, 0, 0, 0.35);
+
+
+    /* ICON */
+
+    --toggle-icon-filter: brightness(100);
+
+}
+
+
+/* =========================
+   RESET
+========================= */
+
+*{
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+/* =========================
+   HTML
+========================= */
+
+html{
+
+    scroll-behavior: smooth;
+
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+body{
+
+    font-family: 'Poppins', sans-serif;
+
+    background-color: var(--bg-color);
+
+    color: var(--text-color);
+
+    transition:
+        background-color 0.4s ease,
+        color 0.4s ease;
+
+}
+
+
+/* =========================
+   SECTION
+========================= */
+
+section{
+
+    padding: 80px 0;
+
+    transition: 0.4s ease;
+
+}
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container{
+
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: auto;
+
+}
+
+
+/* =========================
+   SECTION TITLE
+========================= */
+
+.section-title{
+
+    text-align: center;
+
+    font-size: 42px;
+
+    font-weight: 700;
+
+    margin-bottom: 60px;
+
+    color: var(--heading-color);
+
+    position: relative;
+
+}
+
+
+/* UNDERLINE EFFECT */
+
+.section-title::after{
+
+    content: "";
+
+    width: 70px;
+
+    height: 4px;
+
+    background-color: var(--primary-color);
+
+    position: absolute;
+
+    left: 50%;
+
+    bottom: -14px;
+
+    transform: translateX(-50%);
+
+    border-radius: 10px;
+
+}
+
+
+/* =========================
+   GLOBAL CARD EFFECT
+========================= */
+
+.skill-card,
+.project-card,
+.education-content,
+.experience-card,
+.contact-form-card,
+.contact-item{
+
+    box-shadow:
+        0 8px 25px var(--shadow-color);
+
+}
+
+
+/* =========================
+   GLOBAL BUTTON / LINK EFFECT
+========================= */
+
+button,
+a{
+
+    transition: 0.3s ease;
+
+}
+
+
+/* =========================
+   CUSTOM SCROLLBAR
+========================= */
+
+::-webkit-scrollbar{
+
+    width: 10px;
+
+}
+
+
+::-webkit-scrollbar-track{
+
+    background: var(--bg-color);
+
+}
+
+
+::-webkit-scrollbar-thumb{
+
+    background: var(--primary-color);
+
+    border-radius: 10px;
+
+}
+
+
+::-webkit-scrollbar-thumb:hover{
+
+    background: var(--primary-hover);
+
+}
+
+
+/* =========================
+   IMAGE SELECTION REMOVE
+========================= */
+
+img{
+
+    user-select: none;
+
+}
+
+
+/* =========================
+   SMOOTH INPUTS
+========================= */
+
+input,
+textarea,
+button{
+
+    font-family: inherit;
+
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width: 768px){
+
+    section{
+
+        padding: 65px 0;
+
+    }
+
+    .section-title{
+
+        font-size: 34px;
+
+        margin-bottom: 50px;
+
+    }
+
+}
+
+@media(max-width: 768px){
+
+    section{
+
+        padding: 60px 0;
+
+    }
+
+    .section-title{
+
+        font-size: 30px;
+
+        margin-bottom: 40px;
+
+    }
+
+    .container{
+
+        width: 92%;
+
+    }
+
+    *{
+
+        max-width: 100%;
+
+    }
+
+    body{
+
+        overflow-x: hidden;
+
+    }
+
+}

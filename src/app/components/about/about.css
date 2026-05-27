@@ -1,0 +1,104 @@
+/* ABOUT SECTION */
+
+.about-section{
+
+    background-color: var(--section-color);
+
+    color: var(--text-color);
+
+    padding-top: 20px;
+
+    transition: 0.4s ease;
+
+}
+
+
+/* CONTENT */
+
+.about-content{
+
+    text-align: center;
+
+}
+
+
+/* ABOUT CARD */
+
+.about-card{
+
+    background-color: var(--card-color);
+
+    padding: 45px;
+
+    border-radius: 18px;
+
+    transition: 0.3s ease;
+
+    border: 1px solid transparent;
+
+}
+
+
+/* CARD HOVER */
+
+.about-card:hover{
+
+    transform: translateY(-5px);
+
+    border-color: var(--primary-color);
+
+    box-shadow: 0 10px 25px rgba(56, 189, 248, 0.15);
+
+}
+
+
+/* HEADING */
+
+.about-heading{
+
+    font-size: 38px;
+
+    font-weight: 700;
+
+    margin-bottom: 30px;
+
+    color: var(--primary-color);
+
+}
+
+
+/* DESCRIPTION */
+
+.about-description{
+
+    font-size: 18px;
+
+    line-height: 2;
+
+    color: var(--secondary-text);
+
+    margin-bottom: 20px;
+
+}
+
+
+/* REMOVE EXTRA SPACE */
+
+.about-description:last-child{
+
+    margin-bottom: 0;
+
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width: 768px){
+
+    .about-card{
+
+        padding: 30px;
+
+    }
+
+}

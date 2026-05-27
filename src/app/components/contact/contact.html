@@ -1,0 +1,133 @@
+<section id="contact" class="contact-section">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Contact Me
+        </h2>
+
+        <div class="contact-wrapper">
+
+            <!-- LEFT SIDE -->
+
+            <div class="contact-info">
+
+                <div class="contact-badge">
+                    📩 Get In Touch
+                </div>
+
+                <h3 class="contact-heading">
+                    Let’s Work Together 🚀
+                </h3>
+
+                <p class="contact-description">
+
+                    Have an opportunity or project idea?
+
+                    Feel free to send me a message. I’m always open to discussing new projects, creative ideas, and opportunities.
+
+                </p>
+
+                <!-- CONTACT ITEMS -->
+
+                <div class="contact-items">
+
+                    <!-- EMAIL -->
+
+                    <div class="contact-item">
+
+                        📧 
+
+                        <a href="mailto:yourmail@gmail.com">
+                            pavankumarmummadi57@gmail.com
+                        </a>
+
+                    </div>
+
+                    <!-- ROLE -->
+
+                    <div class="contact-item">
+                        💼 Java Full Stack Developer
+                    </div>
+
+                    <!-- LOCATION -->
+
+                    <div class="contact-item">
+                        📍 Andhra Pradesh, India
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT SIDE -->
+
+            <div class="contact-form-card">
+
+                <form #f="ngForm" (ngSubmit)="sendEmail(f.value)">
+
+                    <!-- NAME -->
+
+                    <div class="mb-4">
+
+                        <input 
+                            type="text"
+                            name="name"
+                            ngModel
+                            class="form-control custom-input"
+                            placeholder="Your Name"
+                            required
+                        >
+
+                    </div>
+
+                    <!-- EMAIL -->
+
+                    <div class="mb-4">
+
+                        <input 
+                            type="email"
+                            name="email"
+                            ngModel
+                            class="form-control custom-input"
+                            placeholder="Your Email"
+                            required
+                        >
+
+                    </div>
+
+                    <!-- MESSAGE -->
+
+                    <div class="mb-4">
+
+                        <textarea 
+                            name="message"
+                            ngModel
+                            rows="5"
+                            class="form-control custom-input"
+                            placeholder="Your Message"
+                            required
+                        ></textarea>
+
+                    </div>
+
+                    <!-- BUTTON -->
+
+                    <button 
+                        type="submit"
+                        class="send-btn w-100"
+                    >
+
+                        Send Message 🚀
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>

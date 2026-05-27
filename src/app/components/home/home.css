@@ -1,0 +1,361 @@
+/* HOME SECTION */
+
+.home-section{
+
+    padding-top: 120px;
+
+    padding-bottom: 60px;
+
+    background-color: var(--section-color);
+
+    color: var(--text-color);
+
+    transition: 0.4s ease;
+
+    animation: fadeIn 1s ease;
+
+}
+
+
+/* HERO ROW */
+
+.hero-row{
+
+    min-height: 85vh;
+
+    display: flex;
+
+    align-items: center;
+
+}
+
+
+/* BADGE */
+
+.hero-badge{
+
+    display: inline-block;
+
+    padding: 8px 18px;
+
+    border-radius: 30px;
+
+    background-color: var(--card-color);
+
+    color: var(--primary-color);
+
+    margin-bottom: 20px;
+
+    font-weight: 600;
+
+    font-size: 15px;
+
+    animation: slideUp 0.8s ease;
+
+}
+
+
+/* WELCOME TEXT */
+
+.welcome-text{
+
+    font-size: 28px;
+
+    color: var(--secondary-text);
+
+    margin-bottom: 10px;
+
+    animation: slideUp 1s ease;
+
+}
+
+
+/* MAIN NAME */
+
+.main-name{
+
+    font-size: 70px;
+
+    font-weight: 700;
+
+    margin-bottom: 15px;
+
+    color: var(--text-color);
+
+    line-height: 1.1;
+
+    animation: slideUp 1.2s ease;
+
+}
+
+
+/* ROLE */
+
+.role-text{
+
+    font-size: 38px;
+
+    font-weight: 700;
+
+    margin-bottom: 25px;
+
+    background: linear-gradient(
+        to right,
+        #38bdf8,
+        #0ea5e9
+    );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+
+    animation: slideUp 1.4s ease;
+
+}
+
+
+/* DESCRIPTION */
+
+.home-description{
+
+    color: var(--secondary-text);
+
+    line-height: 1.9;
+
+    font-size: 18px;
+
+    max-width: 650px;
+
+    margin-bottom: 35px;
+
+    animation: slideUp 1.6s ease;
+
+}
+
+
+/* BUTTONS */
+
+.home-buttons{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+    animation: slideUp 1.8s ease;
+
+}
+
+
+/* CUSTOM BUTTON */
+
+.custom-btn{
+
+    padding: 12px 30px;
+
+    border-radius: 30px;
+
+    font-weight: 600;
+
+    border: none;
+
+    transition: 0.3s ease;
+
+}
+
+
+/* BUTTON HOVER */
+
+.custom-btn:hover{
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 10px 25px rgba(56, 189, 248, 0.3);
+
+}
+
+
+/* DEVELOPER IMAGE */
+
+.developer-img{
+
+    width: 100%;
+
+    max-width: 450px;
+
+    animation: float 3s ease-in-out infinite;
+
+    filter: drop-shadow(
+        0 10px 25px rgba(56, 189, 248, 0.25)
+    );
+
+}
+
+
+/* FLOAT ANIMATION */
+
+@keyframes float {
+
+    0%{
+
+        transform: translateY(0px);
+
+    }
+
+    50%{
+
+        transform: translateY(-15px);
+
+    }
+
+    100%{
+
+        transform: translateY(0px);
+
+    }
+
+}
+
+
+/* FADE IN */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity: 0;
+
+    }
+
+    to{
+
+        opacity: 1;
+
+    }
+
+}
+
+
+/* SLIDE UP */
+
+@keyframes slideUp{
+
+    from{
+
+        opacity: 0;
+
+        transform: translateY(40px);
+
+    }
+
+    to{
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width: 992px){
+
+    .hero-row{
+
+        text-align: center;
+
+    }
+
+    .main-name{
+
+        font-size: 52px;
+
+    }
+
+    .role-text{
+
+        font-size: 30px;
+
+    }
+
+    .home-description{
+
+        margin-left: auto;
+
+        margin-right: auto;
+
+    }
+
+    .home-buttons{
+
+        justify-content: center;
+
+    }
+
+    .developer-img{
+
+        margin-top: 40px;
+
+        max-width: 320px;
+
+    }
+
+}
+
+@media(max-width: 768px){
+
+    .hero-row{
+
+        text-align: center;
+
+        min-height: auto;
+
+        gap: 40px;
+
+    }
+
+    .main-name{
+
+        font-size: 48px;
+
+    }
+
+    .role-text{
+
+        font-size: 28px;
+
+    }
+
+    .welcome-text{
+
+        font-size: 22px;
+
+    }
+
+    .home-description{
+
+        font-size: 16px;
+
+        margin: auto auto 30px;
+
+    }
+
+    .home-buttons{
+
+        justify-content: center;
+
+    }
+
+    .developer-img{
+
+        max-width: 320px;
+
+    }
+
+}
